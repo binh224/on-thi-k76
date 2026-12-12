@@ -1,0 +1,5 @@
+_auth.db
+_progress_sync.json
+_scratch/
+__pycache__/
+*.pyc

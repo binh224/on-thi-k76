@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: on-thi-k76
+    runtime: python
+    buildCommand: ""
+    startCommand: python workspace/server.py --no-login-wall --strict-port
+    disk: { name: data, mountPath: /opt/render/project/src/workspace/data, sizeGB: 1 }
